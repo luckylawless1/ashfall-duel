@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c0a10; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+#stage-wrap { width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #17101c;
+  border: 2px solid #3a2a44;
+  border-radius: 6px;
+}
+#help {
+  margin: 8px 4px 0;
+  color: #b9a8c9;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
